@@ -1,0 +1,181 @@
+# Sample configuration for POI Management System
+# This demonstrates the YAML structure for the system
+
+poi_types:
+  museum:
+    required_attributes:
+      - exhibition_type
+      - entry_fee
+  
+  restaurant:
+    required_attributes:
+      - cuisine_type
+      - price_range
+  
+  park:
+    required_attributes:
+      - area_hectares
+      - facilities
+  
+  hotel:
+    required_attributes:
+      - star_rating
+      - room_count
+  
+  beach:
+    required_attributes:
+      - length_km
+      - facilities
+  
+  educational:
+    required_attributes:
+      - institution_type
+      - student_capacity
+
+pois:
+  - name: "Central Art Museum"
+    x: 100
+    y: 200
+    type: museum
+    attributes:
+      exhibition_type: "fine_arts"
+      entry_fee: 15.0
+  
+  - name: "Pizza Palace"
+    x: 300
+    y: 400
+    type: restaurant
+    attributes:
+      cuisine_type: "italian"
+      price_range: "moderate"
+  
+  - name: "Central Park"
+    x: 500
+    y: 600
+    type: park
+    attributes:
+      area_hectares: 50.0
+      facilities: ["playground", "pond", "walking_trails", "tennis_courts"]
+  
+  - name: "Grand Hotel"
+    x: 700
+    y: 800
+    type: hotel
+    attributes:
+      star_rating: 5
+      room_count: 200
+  
+  - name: "Sunset Beach"
+    x: 200
+    y: 800
+    type: beach
+    attributes:
+      length_km: 2.5
+      facilities: ["lifeguard", "restrooms", "parking"]
+  
+  - name: "University Campus"
+    x: 600
+    y: 300
+    type: educational
+    attributes:
+      institution_type: "university"
+      student_capacity: 15000
+  
+  - name: "Science Museum"
+    x: 150
+    y: 350
+    type: museum
+    attributes:
+      exhibition_type: "science"
+      entry_fee: 12.0
+  
+  - name: "Sushi House"
+    x: 450
+    y: 250
+    type: restaurant
+    attributes:
+      cuisine_type: "japanese"
+      price_range: "expensive"
+  
+  - name: "Botanical Gardens"
+    x: 350
+    y: 700
+    type: park
+    attributes:
+      area_hectares: 25.0
+      facilities: ["greenhouse", "gift_shop", "guided_tours"]
+
+visitors:
+  - name: "Alice Johnson"
+    nationality: "USA"
+    visits:
+      - poi_id: "poi_1"
+        date: "15/01/2024"
+        rating: 8
+      - poi_id: "poi_2"
+        date: "16/01/2024"
+        rating: 7
+      - poi_id: "poi_5"
+        date: "17/01/2024"
+        rating: 9
+  
+  - name: "Bob Smith"
+    nationality: "Canada"
+    visits:
+      - poi_id: "poi_1"
+        date: "20/01/2024"
+        rating: 9
+      - poi_id: "poi_3"
+        date: "21/01/2024"
+        rating: 6
+      - poi_id: "poi_6"
+        date: "22/01/2024"
+        rating: 8
+  
+  - name: "Carol Williams"
+    nationality: "UK"
+    visits:
+      - poi_id: "poi_2"
+        date: "25/01/2024"
+        rating: 8
+      - poi_id: "poi_3"
+        date: "26/01/2024"
+        rating: 9
+      - poi_id: "poi_4"
+        date: "27/01/2024"
+        rating: 10
+      - poi_id: "poi_7"
+        date: "28/01/2024"
+        rating: 7
+  
+  - name: "David Chen"
+    nationality: "China"
+    visits:
+      - poi_id: "poi_5"
+        date: "30/01/2024"
+        rating: 9
+      - poi_id: "poi_8"
+        date: "31/01/2024"
+        rating: 8
+      - poi_id: "poi_9"
+        date: "01/02/2024"
+        rating: 9
+  
+  - name: "Emma Rodriguez"
+    nationality: "Spain"
+    visits:
+      - poi_id: "poi_1"
+        date: "05/02/2024"
+        rating: 8
+      - poi_id: "poi_2"
+        date: "06/02/2024"
+        rating: 7
+      - poi_id: "poi_3"
+        date: "07/02/2024"
+        rating: 8
+      - poi_id: "poi_4"
+        date: "08/02/2024"
+        rating: 9
+      - poi_id: "poi_5"
+        date: "09/02/2024"
+        rating: 10
